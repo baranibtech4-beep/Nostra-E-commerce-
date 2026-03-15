@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Collections</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Offer-bar -->
+    <div class="offer-bar" id="offer-bar">
+        <p>Sign Up and <strong>GET 20% OFF</strong> for your first Order</p>
+        <button id="offer-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Navbar-section -->
+    <nav class="navbar">
+        <h1 class="logo">Nostra</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#new-arrival">New Arrival</a></li>
+            <li><a href="index.html#most-wanted">Most Wanted</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Sidenavbar -->
+    <div class="side-navbar" id="side-navbar">
+        <button class="side-navbar-close" id="side-navbar-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <ul class="side-navbar-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#new-arrival">New Arrival</a></li>
+            <li><a href="index.html#most-wanted">Most Wanted</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Collections-section -->
+    <section class="collections-section">
+        <div class="collections-layout">
+
+            <!-- Filters -->
+            <div class="filter-panel">
+                <div class="filter-group">
+                    <h3>Occasion</h3>
+                    <label><input type="checkbox" value="casual" class="filter-checkbox"> Casual</label>
+                    <label><input type="checkbox" value="formal" class="filter-checkbox"> Formal</label>
+                    <label><input type="checkbox" value="party" class="filter-checkbox"> Party</label>
+                    <label><input type="checkbox" value="sports" class="filter-checkbox"> Sports</label>
+                </div>
+                <div class="filter-group">
+                    <h3>Colors</h3>
+                    <label><input type="checkbox" value="black" class="filter-checkbox"> Black</label>
+                    <label><input type="checkbox" value="white" class="filter-checkbox"> White</label>
+                    <label><input type="checkbox" value="blue" class="filter-checkbox"> Blue</label>
+                    <label><input type="checkbox" value="red" class="filter-checkbox"> Red</label>
+                </div>
+                <div class="filter-group">
+                    <h3>Arrivals</h3>
+                    <label><input type="checkbox" value="new" class="filter-checkbox"> New Arrivals</label>
+                    <label><input type="checkbox" value="bestseller" class="filter-checkbox"> Best Seller</label>
+                </div>
+                <div class="vertical-line"></div>
+            </div>
+
+            <!-- Search + Products -->
+            <div class="product-panel">
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search products...">
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+
+                    <div class="product-card" data-name="casual denim jacket" data-occasion="casual" data-color="blue"
+                        data-arrival="bestseller">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=350&fit=crop"
+                            alt="Denim Jacket">
+                        <p>Casual Denim Jacket</p>
+                    </div>
+
+                    <div class="product-card" data-name="formal white shirt" data-occasion="formal" data-color="white"
+                        data-arrival="new">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=350&fit=crop"
+                            alt="White Shirt">
+                        <p>Formal White Shirt</p>
+                    </div>
+
+                    <div class="product-card" data-name="party black dress" data-occasion="party" data-color="black"
+                        data-arrival="bestseller">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=300&h=350&fit=crop"
+                            alt="Black Dress">
+                        <p>Party Black Dress</p>
+                    </div>
+
+                    <div class="product-card" data-name="sports red hoodie" data-occasion="sports" data-color="red"
+                        data-arrival="new">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=300&h=350&fit=crop"
+                            alt="Red Hoodie">
+                        <p>Sports Red Hoodie</p>
+                    </div>
+
+                    <div class="product-card" data-name="casual blue jeans" data-occasion="casual" data-color="blue"
+                        data-arrival="new">
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=300&h=350&fit=crop"
+                            alt="Blue Jeans">
+                        <p>Casual Blue Jeans</p>
+                    </div>
+
+                    <div class="product-card" data-name="formal black suit" data-occasion="formal" data-color="black"
+                        data-arrival="bestseller">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=300&h=350&fit=crop"
+                            alt="Black Suit">
+                        <p>Formal Black Suit</p>
+                    </div>
+
+                    <div class="product-card" data-name="casual white sneakers" data-occasion="casual"
+                        data-color="white" data-arrival="new">
+                        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=300&h=350&fit=crop"
+                            alt="White Sneakers">
+                        <p>Casual White Sneakers</p>
+                    </div>
+
+                    <div class="product-card" data-name="sports blue tracksuit" data-occasion="sports" data-color="blue"
+                        data-arrival="bestseller">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=350&fit=crop"
+                            alt="Blue Tracksuit">
+                        <p>Sports Blue Tracksuit</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Newsletter-section -->
+    <section class="newsletter-section">
+        <h2>Join our News Letter</h2>
+        <p>Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+        <input type="email" placeholder="Enter your email address">
+        <button class="subscribe-btn">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+    </section>
+
+    <!-- Footer-section -->
+    <footer class="footer">
+        <h2 class="logo">Nostra</h2>
+        <p>The Standard chunk of Lorem ipsum used since the 1500s is reproduced below for those interested</p>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+        <p class="copyright">@ 2023 Nostra.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

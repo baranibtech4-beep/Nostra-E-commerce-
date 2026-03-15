@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Fashion E-Commerce</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Popup-Offer -->
+    <div class="offer-bar" id="offer-bar">
+        <p>Sign Up and <strong>GET 20% OFF</strong> for your first Order</p>
+        <button id="offer-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Navbar-section -->
+    <nav class="navbar">
+        <h1 class="logo">Nostra</h1>
+
+        <!-- Navigation-links -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#new-arrival">New Arrival</a></li>
+            <li><a href="#most-wanted">Most Wanted</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Menu button -->
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- sidenavbar -->
+    <div class="side-navbar" id="side-navbar">
+        <button class="side-navbar-close" id="side-navbar-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <ul class="side-navbar-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#new-arrival">New Arrival</a></li>
+            <li><a href="#most-wanted">Most Wanted</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Image-slider -->
+    <section class="slider-section">
+        <div class="slider">
+            <button class="slider-btn slider-left" id="slider-left">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="slider-images" id="slider-images">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&h=500&fit=crop"
+                    alt="Summer Collection" class="slider-image">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=500&fit=crop"
+                    alt="New Styles" class="slider-image">
+                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&h=500&fit=crop"
+                    alt="Trending Fashion" class="slider-image">
+            </div>
+
+            <div class="slider-content">
+                <h1>Level up your style with our</h1>
+                <h3>Summer Collections</h3>
+                <button class="shop-now-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <button class="slider-btn slider-right" id="slider-right">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Brands-section -->
+    <section class="brands-section">
+        <h2 class="section-title">Brands</h2>
+        <div class="brands">
+            <div class="brand-item">
+                <i class="fa-brands fa-puma"></i>
+                <p>Puma</p>
+            </div>
+            <div class="brand-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas"
+                    class="brand-icon">
+                <p>Adidas</p>
+            </div>
+            <div class="brand-item">
+                <i class="fa-brands fa-shopify"></i>
+                <p>Simple</p>
+            </div>
+            <div class="brand-item">
+                <i class="fa-solid fa-leaf"></i>
+                <p>Leaves</p>
+            </div>
+            <div class="brand-item">
+                <i class="fa-brands fa-behance"></i>
+                <p>Behance</p>
+            </div>
+            <div class="brand-item">
+                <i class="fa-brands fa-twitch"></i>
+                <p>Twitch</p>
+            </div>
+            <div class="brand-item">
+                <i class="fa-solid fa-leaf"></i>
+                <p>Leaves</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer-experience-section -->
+    <section class="services-section">
+        <div class="services-header">
+            <div>
+                <h2>We Provide Best</h2>
+                <h2>Customer Experiences</h2>
+            </div>
+            <p class="services-tagline">|| We ensure that our customers have the best shopping experience</p>
+        </div>
+
+        <div class="services-cards">
+            <div class="service-card">
+                <i class="fa-regular fa-circle-check"></i>
+                <h4>Original Products</h4>
+                <p>We offer 100% authentic and high-quality products sourced directly from trusted brands.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Satisfaction Guarantee</h4>
+                <p>We are committed to providing the best shopping experience with hassle-free returns.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-broom"></i>
+                <h4>New Arrival Everyday</h4>
+                <p>Stay ahead of the trends with fresh arrivals added every single day.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h4>Fast & Free Shipping</h4>
+                <p>Enjoy quick delivery and free shipping on all orders above a minimum value.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New-arrival-section -->
+    <section class="new-arrival-section" id="new-arrival">
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="new-arrival-grid">
+
+            <div class="new-arrival-item">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop"
+                    alt="White T-Shirt">
+                <div class="overlay"></div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="new-arrival-item">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=500&fit=crop"
+                    alt="Casual Shirt">
+                <div class="overlay"></div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="new-arrival-item">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop"
+                    alt="Floral Shirt">
+                <div class="overlay"></div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="new-arrival-item">
+                <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop"
+                    alt="Graphic Tee">
+                <div class="overlay"></div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Most-wanted-section -->
+    <section class="most-wanted-section" id="most-wanted">
+        <h2 class="section-title">Most Wanted</h2>
+        <div class="most-wanted-grid">
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=300&h=400&fit=crop"
+                    alt="Product 1">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=300&h=400&fit=crop"
+                    alt="Product 2">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=300&h=400&fit=crop"
+                    alt="Product 3">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1560243563-062bfc001d68?w=300&h=400&fit=crop"
+                    alt="Product 4">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=300&h=400&fit=crop"
+                    alt="Product 5">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=400&fit=crop"
+                    alt="Product 6">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=400&fit=crop"
+                    alt="Product 7">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="most-wanted-item">
+                <span class="sale-tag">sale</span>
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=400&fit=crop"
+                    alt="Product 8">
+                <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Limited-offer-section -->
+    <section class="limited-offer-section">
+        <div class="limited-offer">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&h=400&fit=crop"
+                alt="Limited Offer">
+            <div class="limited-offer-text">
+                <h3>Limited Offer</h3>
+                <h4>35% OFF on this for the first 30 Customers</h4>
+                <button class="shop-now-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter-section -->
+    <section class="newsletter-section">
+        <h2>Join our News Letter</h2>
+        <p>Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+        <input type="email" placeholder="Enter your email address">
+        <button class="subscribe-btn">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2 class="logo">Nostra</h2>
+        <p>The Standard chunk of Lorem ipsum used since the 1500s is reproduced below for those interested</p>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+        <p class="copyright">@ 2023 Nostra.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
